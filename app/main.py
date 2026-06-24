@@ -12,7 +12,7 @@ app = FastAPI(title="API Kelayakan Bibit Padi")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["http://localhost:3000", "https://perceptron.kisara.my.id"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
